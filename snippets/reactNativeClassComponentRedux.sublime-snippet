@@ -1,5 +1,5 @@
 <snippet>
-<content><![CDATA[import React from 'react'
+<content><![CDATA[
 import { View, Text } from 'react-native'
 import PropTypes from 'prop-types'
 import { connect } from 'react-redux'

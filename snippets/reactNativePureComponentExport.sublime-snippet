@@ -1,5 +1,5 @@
 <snippet>
-<content><![CDATA[import React from 'react'
+<content><![CDATA[
 import { Text, View } from 'react-native'
 
 export class ${1:${TM_FILENAME/(.+)\..+|.*/$1/:name}} extends React.PureComponent {

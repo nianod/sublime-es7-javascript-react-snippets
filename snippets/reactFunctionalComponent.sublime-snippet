@@ -1,5 +1,5 @@
 <snippet>
-<content><![CDATA[import React from 'react'
+<content><![CDATA[
 
 export default function ${1:${TM_FILENAME/(.+)\..+|.*/$1/:name}}() {
 	return (

@@ -1,6 +1,6 @@
 <snippet>
-<content><![CDATA[import 'react-native'
-import React from 'react'
+<content><![CDATA[
+import 'react-native'
 import renderer from 'react-test-renderer'
 import { Provider } from 'react-redux'
 

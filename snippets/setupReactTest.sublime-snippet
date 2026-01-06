@@ -1,5 +1,5 @@
 <snippet>
-<content><![CDATA[import React from 'react'
+<content><![CDATA[
 import renderer from 'react-test-renderer'
 
 import { ${1:${TM_FILENAME/(.+)\..+|.*/$1/:name}} } from '../${1:${TM_FILENAME_BASE}}'
